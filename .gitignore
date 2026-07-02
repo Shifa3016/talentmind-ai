@@ -1,0 +1,28 @@
+# Models and Datasets
+models/
+\[PUB\] India_runs_data_and_ai_challenge/
+__MACOSX/
+data_cache/
+
+# Python Cache and Visuals
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.ipynb_checkpoints/
+grep.exe.stackdump
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit Local Configuration
+.streamlit/
+
+# OS Specific Files
+.DS_Store
+Thumbs.db
+desktop.ini

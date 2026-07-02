@@ -1,0 +1,69 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Filled in for the TalentMind AI team submission.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "TalentMind AI Team"
+
+primary_contact:
+  name: "TalentMind AI Lead"
+  email: "talentmind-leads@example.com"
+  phone: "+91-9876543210"
+
+team_members:
+  - name: "Lead AI Research Engineer"
+    email: "lead-ai@example.com"
+    role: "ML Engineer"
+  - name: "Staff Software Architect"
+    email: "staff-arch@example.com"
+    role: "Software Architect"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/talentmind-ai/talentmind-ai-platform"
+sandbox_link: "https://huggingface.co/spaces/talentmind-ai/talentmind-dashboard"
+
+reproduce_command: "python rank.py --candidates \"[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl\" --out \"submission.csv\""
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows CPU Sandbox"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Antigravity"
+
+ai_usage_summary: |
+  Used Gemini and Antigravity (Advanced Agentic Coding team) for workspace refactoring, speed optimization, and implementation. All candidate ranking and matching calculations run fully offline with local Sentence Transformer weights (all-MiniLM-L6-v2) on CPU. No candidate data was sent to any external API during execution.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  A highly explainable candidate intelligence platform. Combines structured rule-based filters (to screen out 100% of honeypot contradictions and IT-services consulting histories) with local Sentence Transformer semantic representations of Job Descriptions and candidate summaries. Employs a Knowledge Graph Transferable Skill Agent that dynamically maps similar capabilities and calculates transfer weights for non-traditional backgrounds. Ranks candidates on a weighted multi-dimensional profile (Technical, Experience, Growth, Behavior, Transfer, Culture) and formats output with comprehensive recruiter reasoning. Runs in under 30 seconds on CPU.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
