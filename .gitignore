@@ -2,7 +2,6 @@
 models/
 data/
 __MACOSX/
-data_cache/
 
 # Python Cache and Visuals
 **/__pycache__/

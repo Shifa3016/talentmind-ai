@@ -669,6 +669,9 @@ with tab4:
     if candidates_pool_lazy is None:
         with st.spinner("Lazy loading overall candidate pool (100K) for demographics comparison..."):
             candidates_pool_lazy = load_candidates_cached()
+    if not candidates_pool_lazy:
+        # Fallback to pre-filtered subpool if the 464MB file is missing (e.g. in cloud deployment)
+        candidates_pool_lazy = evaluated_candidates
     fair_results = fairness_agent.analyze_fairness(rankings, candidates_pool_lazy)
     
     col1, col2 = st.columns(2)
