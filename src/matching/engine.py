@@ -39,12 +39,16 @@ class SemanticMatchingEngine:
         self.dna_agent = CandidateDNAAgent()
         self.job_agent = JobUnderstandingAgent()
         
-        # Load local Sentence Transformer offline
+        # Load local Sentence Transformer offline if it exists, otherwise fallback to online download
         if model_path is None:
             model_path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'models', 'all-MiniLM-L6-v2')
             
-        print(f"Loading local Sentence Transformer model from: {model_path}")
-        self.model = SentenceTransformer(model_path)
+        if os.path.exists(model_path):
+            print(f"Loading local Sentence Transformer model from: {model_path}")
+            self.model = SentenceTransformer(model_path)
+        else:
+            print("Local model path not found. Downloading 'all-MiniLM-L6-v2' from Hugging Face...")
+            self.model = SentenceTransformer('all-MiniLM-L6-v2')
 
     def pre_filter_candidates(self, candidates_iter):
         """
