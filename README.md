@@ -65,9 +65,9 @@ Due to GitHub's file-size limitations (candidates dataset is ~464 MB), large dat
 
 1. Download the official Hack2Skill challenge datasets.
 2. Place the dataset directory at the repository root:
-   `[PUB] India_runs_data_and_ai_challenge/`
+   `data/`
 3. Verify that the files are structured as:
-   `[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl`
+   `data/candidates.jsonl`
 
 ---
 
@@ -88,13 +88,13 @@ To guarantee 100% offline local model inference without requiring internet acces
 Run the end-to-end matching pipeline on the 100K candidate dataset. It automatically applies filters, runs semantic evaluations, resolves tie-breaks (`candidate_id` ascending for equal scores), and writes the top 100 candidates to the output CSV.
 
 ```bash
-python rank.py --candidates "[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl" --out "submission.csv"
+python rank.py --candidates "data/candidates.jsonl" --out "submission.csv"
 ```
 
 ### Validating the Output
 To verify compliance with formatting, schema, and sorting criteria:
 ```bash
-python "[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/validate_submission.py" "submission.csv"
+python "data/validate_submission.py" "submission.csv"
 ```
 
 ---

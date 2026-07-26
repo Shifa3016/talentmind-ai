@@ -97,7 +97,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Define paths
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '[PUB] India_runs_data_and_ai_challenge', 'India_runs_data_and_ai_challenge')
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 CANDIDATES_PATH = os.path.join(DATA_DIR, 'candidates.jsonl')
 JD_PATH = os.path.join(DATA_DIR, 'job_description.docx')
 

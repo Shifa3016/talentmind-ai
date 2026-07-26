@@ -98,7 +98,7 @@ def main():
     jd_path = args.jd
     if not jd_path:
         # Check standard location
-        candidate_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), '[PUB] India_runs_data_and_ai_challenge', 'India_runs_data_and_ai_challenge')
+        candidate_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
         jd_path = os.path.join(candidate_dir, 'job_description.docx')
         if not os.path.exists(jd_path):
             # Try current folder
