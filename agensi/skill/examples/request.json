@@ -1,0 +1,33 @@
+{
+  "job": {
+    "required_skills": ["Python", {"name": "FAISS", "min_months": 12}, "PyTorch"],
+    "preferred_skills": ["SQL"],
+    "min_years_experience": 2
+  },
+  "candidates": [
+    {
+      "candidate_id": "example_A",
+      "skills": ["Python", {"name": "Faiss", "duration_months": 18}, "PyTorch", "SQL"],
+      "profile": {"years_of_experience": 3},
+      "career_history": [
+        {"start_date": "2022-01-01", "end_date": "2025-01-01", "duration_months": 36}
+      ]
+    },
+    {
+      "candidate_id": "example_B",
+      "skills": ["python3", {"name": "Elasticsearch", "duration_months": 24}, "TensorFlow"],
+      "profile": {"years_of_experience": 2}
+    },
+    {
+      "candidate_id": "example_C",
+      "skills": ["Python", {"name": "FAISS"}, "PyTorch"],
+      "career_history": [
+        {"start_date": "2025-03-01", "end_date": "2025-01-01"}
+      ]
+    },
+    {
+      "candidate_id": "example_D",
+      "skills": null
+    }
+  ]
+}

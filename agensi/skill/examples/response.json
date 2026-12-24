@@ -1,0 +1,195 @@
+{
+  "version": "1.0.0",
+  "purpose": "Job-criterion evidence review, not an employment decision.",
+  "mode": "direct_evidence",
+  "comparison_count": 4,
+  "method": "Coverage is documented required skills divided by confirmed required skills. Related skills and semantic similarity are separate prompts for verification; neither counts as direct evidence. Missing evidence does not prove a skill is absent.",
+  "candidate_evidence": [
+    {
+      "candidate_id": "example_A",
+      "required_skill_evidence_coverage_pct": 100.0,
+      "required_documented_count": 3,
+      "required_count": 3,
+      "required_skill_evidence": [
+        {
+          "skill": "faiss",
+          "min_months": 12.0,
+          "reported_months": 18.0,
+          "status": "documented",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "python",
+          "min_months": null,
+          "reported_months": null,
+          "status": "documented",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "pytorch",
+          "min_months": null,
+          "reported_months": null,
+          "status": "documented",
+          "related_reported_skills": []
+        }
+      ],
+      "preferred_skill_evidence": [
+        {
+          "skill": "sql",
+          "min_months": null,
+          "reported_months": null,
+          "status": "documented",
+          "related_reported_skills": []
+        }
+      ],
+      "experience": {
+        "minimum_years": 2.0,
+        "reported_years": 3.0,
+        "status": "reported_minimum_met"
+      },
+      "verification_notes": [],
+      "check_missing_or_conflicting_evidence": false
+    },
+    {
+      "candidate_id": "example_B",
+      "required_skill_evidence_coverage_pct": 33.33,
+      "required_documented_count": 1,
+      "required_count": 3,
+      "required_skill_evidence": [
+        {
+          "skill": "faiss",
+          "min_months": 12.0,
+          "reported_months": null,
+          "status": "not_documented",
+          "related_reported_skills": [
+            "elasticsearch"
+          ]
+        },
+        {
+          "skill": "python",
+          "min_months": null,
+          "reported_months": null,
+          "status": "documented",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "pytorch",
+          "min_months": null,
+          "reported_months": null,
+          "status": "not_documented",
+          "related_reported_skills": [
+            "tensorflow"
+          ]
+        }
+      ],
+      "preferred_skill_evidence": [
+        {
+          "skill": "sql",
+          "min_months": null,
+          "reported_months": null,
+          "status": "not_documented",
+          "related_reported_skills": []
+        }
+      ],
+      "experience": {
+        "minimum_years": 2.0,
+        "reported_years": 2.0,
+        "status": "reported_minimum_met"
+      },
+      "verification_notes": [],
+      "check_missing_or_conflicting_evidence": false
+    },
+    {
+      "candidate_id": "example_C",
+      "required_skill_evidence_coverage_pct": 66.67,
+      "required_documented_count": 2,
+      "required_count": 3,
+      "required_skill_evidence": [
+        {
+          "skill": "faiss",
+          "min_months": 12.0,
+          "reported_months": null,
+          "status": "duration_unknown",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "python",
+          "min_months": null,
+          "reported_months": null,
+          "status": "documented",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "pytorch",
+          "min_months": null,
+          "reported_months": null,
+          "status": "documented",
+          "related_reported_skills": []
+        }
+      ],
+      "preferred_skill_evidence": [
+        {
+          "skill": "sql",
+          "min_months": null,
+          "reported_months": null,
+          "status": "not_documented",
+          "related_reported_skills": []
+        }
+      ],
+      "experience": {
+        "minimum_years": 2.0,
+        "reported_years": null,
+        "status": "unknown"
+      },
+      "verification_notes": [
+        "Career entry 1: end date is before start date."
+      ],
+      "check_missing_or_conflicting_evidence": true
+    },
+    {
+      "candidate_id": "example_D",
+      "required_skill_evidence_coverage_pct": null,
+      "required_documented_count": 0,
+      "required_count": 3,
+      "required_skill_evidence": [
+        {
+          "skill": "faiss",
+          "min_months": 12.0,
+          "reported_months": null,
+          "status": "unknown",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "python",
+          "min_months": null,
+          "reported_months": null,
+          "status": "unknown",
+          "related_reported_skills": []
+        },
+        {
+          "skill": "pytorch",
+          "min_months": null,
+          "reported_months": null,
+          "status": "unknown",
+          "related_reported_skills": []
+        }
+      ],
+      "preferred_skill_evidence": [
+        {
+          "skill": "sql",
+          "min_months": null,
+          "reported_months": null,
+          "status": "unknown",
+          "related_reported_skills": []
+        }
+      ],
+      "experience": {
+        "minimum_years": 2.0,
+        "reported_years": null,
+        "status": "unknown"
+      },
+      "verification_notes": [],
+      "check_missing_or_conflicting_evidence": true
+    }
+  ]
+}
